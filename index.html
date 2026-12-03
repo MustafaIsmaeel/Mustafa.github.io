@@ -27,18 +27,18 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Header / Navigation -->
+  <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Mustafa Alsaegh home">
-        <img src="assets/avatar-ma.jpg" alt="" class="brand-mark" width="32" height="32" />
+        <img src="assets/avatar-ma.jpg" alt="" class="brand-mark" width="30" height="30" />
         <span class="brand-name">Mustafa Alsaegh</span>
       </a>
 
       <nav class="site-nav" id="siteNav" aria-label="Primary">
-        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#case-studies">Case Studies</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
@@ -47,10 +47,10 @@
       <div class="header-actions">
         <button type="button" class="btn btn-sm btn-outline" id="openResumeNav">Résumé</button>
         <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark mode">
-          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="5"></circle>
             <line x1="12" y1="1" x2="12" y2="3"></line>
             <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -63,7 +63,7 @@
           </svg>
         </button>
         <button type="button" class="icon-btn mobile-menu-btn" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -74,142 +74,122 @@
   </header>
 
   <main id="main">
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="eyebrow-pill">
             <span class="status-dot" aria-hidden="true"></span>
-            Ann Arbor, MI &middot; Data Science, Analytics Engineering &amp; AI/ML
+            Ann Arbor, MI &middot; Data Science &amp; AI/ML Engineering
           </div>
           <h1>Mustafa Alsaegh</h1>
           <p class="hero-subtitle">
-            Data Scientist &amp; AI/ML Builder turning complex institutional, energy, and healthcare datasets into reliable forecasting models, automated ETL pipelines, and open-source tools.
+            Data Scientist &amp; AI/ML Builder creating forecasting models, automated ETL pipelines, and open-source tools for research and enterprise analytics.
           </p>
           <p class="hero-summary">
-            M.S. in Data Science from Indiana University Bloomington (3.93 GPA). Experienced across Python, SQL, R, Power BI, Azure, and LLM agentic workflows—focused on measurable accuracy, data governance, and clear decision-ready systems.
+            M.S. in Data Science from Indiana University Bloomington (3.93 GPA). Experienced across Python, SQL, R, Power BI, Azure, and LLM agentic workflows.
           </p>
 
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore Selected Work</a>
+            <a href="#projects" class="btn btn-primary">View Selected Work</a>
             <button type="button" class="btn btn-secondary" id="openResumeHero">View Résumé (PDF)</button>
-            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
           </div>
 
           <div class="hero-links" aria-label="External profiles">
-            <a href="https://github.com/MustafaIsmaeel" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              github.com/MustafaIsmaeel
-            </a>
-            <a href="https://linkedin.com/in/mustafa-alsaegh" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              linkedin.com/in/mustafa-alsaegh
-            </a>
-            <a href="mailto:malsaegh1@gmail.com">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              malsaegh1@gmail.com
-            </a>
+            <a href="https://github.com/MustafaIsmaeel" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a href="https://linkedin.com/in/mustafa-alsaegh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a href="mailto:malsaegh1@gmail.com">malsaegh1@gmail.com</a>
           </div>
         </div>
 
-        <!-- Executive Snapshot Card -->
-        <aside class="hero-card" aria-label="Career impact summary">
+        <aside class="hero-card" aria-label="Key highlights">
           <div class="hero-card-head">
-            <img src="assets/avatar-ma.jpg" alt="Mustafa Alsaegh monogram" class="hero-emblem" width="72" height="72" />
+            <img src="assets/avatar-ma.jpg" alt="Mustafa Alsaegh monogram" class="hero-emblem" width="56" height="56" />
             <div>
-              <div class="hero-card-title">Impact at a Glance</div>
-              <div class="hero-card-sub">Verified across enterprise &amp; research roles</div>
+              <div class="hero-card-title">Career Highlights</div>
+              <div class="hero-card-sub">Enterprise BI &middot; Healthcare ML &middot; Open Source</div>
             </div>
           </div>
 
           <dl class="metric-grid">
             <div class="metric-item">
-              <dt>Executive BI &amp; Reports</dt>
+              <dt>BI &amp; Reports</dt>
               <dd>800+</dd>
-              <span class="metric-note">Power BI dashboards &amp; feeds at WCC</span>
+              <span class="metric-note">Dashboards &amp; data feeds</span>
             </div>
             <div class="metric-item">
-              <dt>Workflow Automation</dt>
+              <dt>Automation</dt>
               <dd>60–80%</dd>
-              <span class="metric-note">Less manual reporting via Python &amp; SQL</span>
+              <span class="metric-note">Less manual reporting</span>
             </div>
             <div class="metric-item">
-              <dt>Clinical &amp; Research Scale</dt>
+              <dt>Healthcare ML</dt>
               <dd>500K+</dd>
-              <span class="metric-note">Records modeled &middot; CHI first-author paper</span>
+              <span class="metric-note">Records &middot; CHI paper</span>
             </div>
             <div class="metric-item">
               <dt>M.S. Data Science</dt>
               <dd>3.93</dd>
-              <span class="metric-note">Indiana University Bloomington</span>
+              <span class="metric-note">Indiana University</span>
             </div>
           </dl>
         </aside>
       </div>
     </section>
 
-    <!-- Selected Projects -->
+    <!-- Curated 6-Project Showcase (2-Column Airy Grid) -->
     <section id="projects" class="section section-alt">
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-kicker">Portfolio</p>
-            <h2>Selected Projects</h2>
-            <p class="section-lead">Open-source AI automation tools, production analytics platforms, and machine learning pipelines.</p>
+            <p class="section-kicker">Selected Work</p>
+            <h2>Featured Projects</h2>
+            <p class="section-lead">Six flagship open-source AI tools, predictive ML models, and production BI systems.</p>
           </div>
           <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
             <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
             <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">Open-Source AI</button>
-            <button type="button" class="filter-btn" data-filter="ml" role="tab" aria-selected="false">Forecasting &amp; ML</button>
-            <button type="button" class="filter-btn" data-filter="bi" role="tab" aria-selected="false">BI &amp; Automation</button>
-            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="ml" role="tab" aria-selected="false">ML &amp; Forecasting</button>
+            <button type="button" class="filter-btn" data-filter="bi" role="tab" aria-selected="false">Enterprise BI</button>
           </div>
         </div>
 
         <div class="projects-grid" id="projectsGrid">
-          <!-- AutoLabMatch -->
+          <!-- 1. AutoLabMatch -->
           <article class="project-card featured-oss" data-category="ai">
             <div class="project-top-bar">
-              <span class="badge badge-accent">Open-Source CLI + AI Skills</span>
-              <a class="repo-link" href="https://github.com/MustafaIsmaeel/AutoLabMatch" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+              <span class="badge badge-accent">Open-Source AI</span>
+              <a class="repo-link" href="https://github.com/MustafaIsmaeel/AutoLabMatch" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
             </div>
             <h3>AutoLabMatch</h3>
-            <p class="project-org">Academic Research Lab Discovery &amp; Grounded Outreach</p>
+            <p class="project-org">Academic Lab Discovery &amp; Citation-Verified Outreach</p>
             <p class="project-desc">
-              Zero-dependency Python CLI &amp; AI Agent Skills suite querying OpenAlex, Semantic Scholar, and arXiv to discover active Principal Investigators, compute explainable 0–100 lab fit scores, audit cold emails against real papers to prevent hallucinations, and sync formatted Excel trackers.
+              Zero-dependency Python CLI and AI Agent Skills toolkit querying OpenAlex, Semantic Scholar, and arXiv to rank active research labs, audit cold emails against real papers, and sync Excel trackers.
             </p>
-            <ul class="project-bullets">
-              <li>Cross-source paper &amp; author deduplication across DOI, arXiv ID, and ORCID.</li>
-              <li>Provider-agnostic REST adapters (Gemini, OpenAI, Anthropic, Ollama, offline).</li>
-              <li>Human-in-the-loop draft-only <code>.eml</code> export with institutional etiquette throttling.</li>
-            </ul>
             <div class="tag-list">
-              <span>Python</span><span>OpenAlex</span><span>Semantic Scholar</span><span>arXiv</span><span>LLM Agents</span><span>OOXML</span>
+              <span>Python</span><span>OpenAlex / arXiv</span><span>LLM Agents</span><span>OOXML</span>
             </div>
           </article>
 
-          <!-- AutoFellowship -->
+          <!-- 2. AutoFellowship -->
           <article class="project-card featured-oss" data-category="ai">
             <div class="project-top-bar">
-              <span class="badge badge-accent">Open-Source CLI + AI Skills</span>
-              <a class="repo-link" href="https://github.com/MustafaIsmaeel/AutoFellowship" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+              <span class="badge badge-accent">Open-Source AI</span>
+              <a class="repo-link" href="https://github.com/MustafaIsmaeel/AutoFellowship" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
             </div>
             <h3>AutoFellowship</h3>
-            <p class="project-org">Fellowship Eligibility Auditor, Story Bank &amp; Deadline Tracker</p>
+            <p class="project-org">Fellowship Eligibility Auditor &amp; Story Bank Engine</p>
             <p class="project-desc">
-              Curated 29-award US &amp; international fellowship and conference travel grant toolkit (NSF GRFP, Knight-Hennessy, Gates Cambridge, Fulbright, NeurIPS/ICML grants) with strict eligibility auditing, rubric-verified essay drafting, recommender brag sheets, and RFC 5545 <code>.ics</code> calendar export.
+              Curated 29-award US &amp; international fellowship and conference travel grant engine with strict eligibility auditing, rubric-verified essay drafting, recommender packets, and <code>.ics</code> deadline calendars.
             </p>
-            <ul class="project-bullets">
-              <li>Separates eligible, borderline, and ineligible awards with transparent blockers.</li>
-              <li>Generates per-fellowship recommender prep packets and T-28d calendar reminders.</li>
-              <li>Built-in word-limit, rubric coverage, and anti-cliché verification engine.</li>
-            </ul>
             <div class="tag-list">
-              <span>Python</span><span>AI Agents</span><span>Eligibility Engine</span><span>ICS Calendar</span><span>Excel Export</span>
+              <span>Python</span><span>AI Agents</span><span>Eligibility Engine</span><span>ICS / Excel</span>
             </div>
           </article>
 
-          <!-- Academic Data Intelligence Platform -->
+          <!-- 3. Academic Data Intelligence Platform -->
           <article class="project-card" data-category="bi">
             <div class="project-media">
               <img src="assets/project1.png" alt="Academic Data Intelligence Platform Power BI dashboard" loading="lazy" />
@@ -221,27 +201,47 @@
               <h3>Academic Data Intelligence Platform</h3>
               <p class="project-org">Washtenaw Community College &middot; Ellucian</p>
               <p class="project-desc">
-                End-to-end Python ETL and Power BI analytics suite unifying Banner, Canvas LMS, and Explorance Blue for division KPI tracking, modality response rates, and executive drill-through reporting.
+                End-to-end Python ETL and Power BI analytics suite unifying Banner, Canvas LMS, and Explorance Blue for division KPI tracking and executive drill-through reporting.
               </p>
               <div class="tag-list">
-                <span>Power BI</span><span>Python</span><span>MS SQL Server</span><span>Azure Blob</span><span>REST APIs</span>
+                <span>Power BI</span><span>Python</span><span>MS SQL Server</span><span>Azure Blob</span>
               </div>
             </div>
           </article>
 
-          <!-- Customer Churn Prediction -->
+          <!-- 4. Clinical Insight & Forecasting Dashboard -->
+          <article class="project-card" data-category="bi ml">
+            <div class="project-media">
+              <img src="assets/project4.png" alt="IU Health operational and clinical insight dashboard" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top-bar">
+                <span class="badge">Healthcare ML &amp; BI</span>
+              </div>
+              <h3>Clinical Insight &amp; Admission Forecasting</h3>
+              <p class="project-org">Indiana University Health</p>
+              <p class="project-desc">
+                Combined operational SLA dashboards with interactive Prophet and LSTM admission forecasting on Azure App Services—improving pilot data interpretation efficiency by 45%.
+              </p>
+              <div class="tag-list">
+                <span>Prophet / LSTM</span><span>Power BI</span><span>Flask &amp; React</span><span>Azure SQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Customer Churn Prediction -->
           <article class="project-card" data-category="ml">
             <div class="project-media">
               <img src="assets/project7.jpg" alt="Customer Churn Prediction Model analytics" loading="lazy" />
             </div>
             <div class="project-body">
               <div class="project-top-bar">
-                <span class="badge">Predictive Modeling</span>
+                <span class="badge">Predictive ML</span>
               </div>
               <h3>Customer Churn Prediction Model</h3>
               <p class="project-org">Indiana University &middot; Kelley School of Business</p>
               <p class="project-desc">
-                Built classification pipelines (Logistic Regression &amp; Random Forest) achieving 87% accuracy in predicting customer churn and surfacing behavioral retention drivers from CRM and transaction logs.
+                Supervised classification pipeline (Logistic Regression &amp; Random Forest) achieving 87% accuracy in predicting churn and surfacing behavioral retention drivers from CRM data.
               </p>
               <div class="tag-list">
                 <span>Python</span><span>scikit-learn</span><span>Pandas</span><span>Classification</span>
@@ -249,118 +249,37 @@
             </div>
           </article>
 
-          <!-- IU CRM Modernization -->
-          <article class="project-card" data-category="bi web">
-            <div class="project-media">
-              <img src="assets/project_crm.jpg" alt="IU CRM Modernization architecture" loading="lazy" />
-            </div>
-            <div class="project-body">
-              <div class="project-top-bar">
-                <span class="badge">Data Modeling &amp; Automation</span>
-              </div>
-              <h3>IU CRM Modernization</h3>
-              <p class="project-org">Indiana University &middot; Dynamics 365</p>
-              <p class="project-desc">
-                Audited Dynamics 365 data architecture, restructured 60+ entity relationships, and automated alumni portal sync via Power Automate &amp; Azure Logic Apps—cutting duplicate data entry by 80%.
-              </p>
-              <div class="tag-list">
-                <span>Dynamics 365</span><span>Power Automate</span><span>Azure Logic Apps</span><span>Power BI</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- AI-Powered Clinical Insight & Admin Ops -->
-          <article class="project-card" data-category="bi ml">
-            <div class="project-media">
-              <img src="assets/project4.png" alt="IU Health operational and clinical insight dashboard" loading="lazy" />
-            </div>
-            <div class="project-body">
-              <div class="project-top-bar">
-                <span class="badge">Healthcare Analytics &amp; Forecasting</span>
-              </div>
-              <h3>Clinical Insight &amp; Admin Ops Dashboard</h3>
-              <p class="project-org">Indiana University Health</p>
-              <p class="project-desc">
-                Combined operational SLA dashboards with interactive Prophet &amp; LSTM admission forecasting on Azure App Services and SQL Database—improving pilot data interpretation efficiency by 45%.
-              </p>
-              <div class="tag-list">
-                <span>Power BI</span><span>Prophet</span><span>LSTM</span><span>React</span><span>Flask</span><span>Azure SQL</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Kelley Business Dashboard -->
-          <article class="project-card" data-category="bi">
-            <div class="project-media">
-              <img src="assets/project_kelley.jpg" alt="Kelley Business Sales and Revenue KPIs dashboard" loading="lazy" />
-            </div>
-            <div class="project-body">
-              <div class="project-top-bar">
-                <span class="badge">Financial KPIs</span>
-              </div>
-              <h3>Sales &amp; Revenue KPI Analytics</h3>
-              <p class="project-org">Indiana University &middot; Kelley School of Business</p>
-              <p class="project-desc">
-                Automated ETL pipeline transforming Excel, SQL Server, and REST/SOAP API feeds into a DAX-driven Power BI model tracking monthly revenue, YoY growth, conversion rates, and margins.
-              </p>
-              <div class="tag-list">
-                <span>Power BI</span><span>DAX</span><span>SQL Server</span><span>SOAP/REST APIs</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- DataQuest Job System -->
-          <article class="project-card" data-category="web">
-            <div class="project-media">
-              <img src="assets/dataquest_job_system.png" alt="DataQuest Job System web application" loading="lazy" />
-            </div>
-            <div class="project-body">
-              <div class="project-top-bar">
-                <span class="badge">Full-Stack Web App</span>
-              </div>
-              <h3>DataQuest Job Discovery Platform</h3>
-              <p class="project-org">Personal Project &middot; 2023</p>
-              <p class="project-desc">
-                Full-stack job exploration and skill-recommendation web application backed by a relational PostgreSQL schema, Node.js/Express REST API, and debounced faceted React search UI.
-              </p>
-              <div class="tag-list">
-                <span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>REST API</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Time-Series Forecasting in Python -->
+          <!-- 6. Time-Series Forecasting in Python -->
           <article class="project-card featured-oss" data-category="ml">
             <div class="project-top-bar">
               <span class="badge">Open-Source Notebooks</span>
-              <a class="repo-link" href="https://github.com/MustafaIsmaeel/TimeSeries-Analysis-and-Forecasting-w-Python" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+              <a class="repo-link" href="https://github.com/MustafaIsmaeel/TimeSeries-Analysis-and-Forecasting-w-Python" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
             </div>
             <h3>Time-Series Analysis &amp; Forecasting</h3>
-            <p class="project-org">Statistical &amp; Machine Learning Modeling in Python</p>
+            <p class="project-org">Statistical &amp; ML Forecasting Workflows in Python</p>
             <p class="project-desc">
-              End-to-end Jupyter notebook workflows covering stationarity diagnostics, seasonal decomposition, ARIMA/ETS baselines, feature-engineered tree models, and rolling-origin cross-validation.
+              Reproducible Jupyter workflows covering stationarity diagnostics, seasonal decomposition, ARIMA/ETS baselines, feature-engineered tree models, and rolling-origin cross-validation.
             </p>
             <div class="tag-list">
-              <span>Python</span><span>Jupyter</span><span>Pandas</span><span>Time Series</span><span>Forecasting</span>
+              <span>Python</span><span>Jupyter</span><span>Time Series</span><span>Forecasting</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Technical Case Studies -->
+    <!-- Forecasting Case Studies (Clean Collapsible Deep Dives) -->
     <section id="case-studies" class="section">
       <div class="container">
         <div class="section-header">
           <div>
             <p class="section-kicker">Deep Dives</p>
-            <h2>Forecasting &amp; ML Case Studies</h2>
-            <p class="section-lead">Architecture, modeling choices, and evaluation methodology for applied forecasting systems.</p>
+            <h2>Forecasting Case Studies</h2>
+            <p class="section-lead">Applied forecasting systems with expandable modeling and architecture notes.</p>
           </div>
         </div>
 
         <div class="case-grid">
-          <!-- Case 1: Duke Energy -->
           <article class="case-card">
             <div class="case-head">
               <div>
@@ -369,55 +288,39 @@
               </div>
               <a class="btn btn-sm btn-outline" href="https://github.com/MustafaIsmaeel/Duke-Energy---Grid-Reliability-Demand-Forecasting-" target="_blank" rel="noopener noreferrer">View Repo &rarr;</a>
             </div>
-
             <p class="case-lead">
-              Dual-track forecasting pipeline designed to reduce customer outage minutes and sharpen 15-minute to 48-hour day-ahead load planning across utility service territories.
+              Dual-track forecasting pipeline combining feeder outage-risk classification (24–72h) and short-term day-ahead load forecasting (15m–48h) across AMI, SCADA, weather, and vegetation telemetry.
             </p>
-
             <div class="case-metrics">
               <div><strong>2 Tracks</strong><span>Outage Risk + Load</span></div>
               <div><strong>15m – 48h</strong><span>Forecast Horizons</span></div>
-              <div><strong>GBM / LSTM</strong><span>Blended Ensemble</span></div>
-              <div><strong>PostGIS</strong><span>Geospatial Joins</span></div>
+              <div><strong>GBM / LSTM</strong><span>Blended Stack</span></div>
+              <div><strong>PostGIS</strong><span>Geospatial Features</span></div>
             </div>
-
-            <div class="case-columns">
-              <div>
-                <h4>Data &amp; Feature Engineering</h4>
-                <ul>
-                  <li>Unified AMI interval telemetry, SCADA signals, asset topology (feeders/poles/transformers), NOAA weather/lightning, and NDVI vegetation indices.</li>
-                  <li>Built a feature store keyed by <code>(feeder_id, timestamp)</code> with 1h/6h/24h rolling aggregates, geospatial span buffers, and sensor-freeze data quality checks.</li>
-                </ul>
-              </div>
-              <div>
-                <h4>Modeling &amp; Operationalization</h4>
-                <ul>
-                  <li><strong>Outage Risk:</strong> Calibrated LightGBM/XGBoost + LSTM models predicting 24–72h feeder outage probability with SHAP driver attribution.</li>
-                  <li><strong>Short-Term Load:</strong> Blended Prophet (calendar/seasonality), GBM (weather/lags), and LSTM (sequences), orchestrated via Airflow &amp; Spark into Power BI reliability maps.</li>
-                </ul>
-              </div>
-            </div>
-
             <details class="arch-details">
-              <summary>View Pipeline Architecture</summary>
+              <summary>Read Modeling, Feature Store &amp; Pipeline Architecture</summary>
+              <div class="case-columns">
+                <div>
+                  <h4>Data &amp; Feature Engineering</h4>
+                  <ul>
+                    <li>Unified AMI interval telemetry, SCADA signals, asset topology, NOAA weather/lightning, and NDVI vegetation indices.</li>
+                    <li>Feature store keyed by <code>(feeder_id, timestamp)</code> with 1h/6h/24h rolling aggregates and PostGIS span buffers.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Modeling &amp; Operations</h4>
+                  <ul>
+                    <li><strong>Outage Risk:</strong> Calibrated LightGBM/XGBoost + LSTM with SHAP driver attribution for crew pre-staging.</li>
+                    <li><strong>Load Forecast:</strong> Prophet + GBM + LSTM ensemble orchestrated via Airflow &amp; Spark into Power BI reliability maps.</li>
+                  </ul>
+                </div>
+              </div>
 <pre><code>AMI / SCADA / Topology + NOAA Weather / NDVI
-                 │
-                 ▼
-  Bronze → Silver → Feature Store (PostGIS + Windowed Aggs)
-                 │
-                 ▼
-  Training &amp; Registry (LightGBM / XGBoost / Prophet / PyTorch LSTM)
-                 │
-                 ▼
-  Airflow Batch/Stream Scoring → Power BI Risk Maps + Crew Pre-Staging Alerts</code></pre>
+  → Bronze → Silver → Feature Store (PostGIS + Windowed Aggs)
+  → LightGBM / XGBoost / Prophet / PyTorch LSTM → Airflow Scoring → Power BI Maps</code></pre>
             </details>
-
-            <div class="tag-list">
-              <span>Python</span><span>XGBoost</span><span>LightGBM</span><span>PyTorch LSTM</span><span>Prophet</span><span>Airflow</span><span>Spark</span><span>PostGIS</span><span>Power BI</span>
-            </div>
           </article>
 
-          <!-- Case 2: Spare-Part Demand Forecasting -->
           <article class="case-card">
             <div class="case-head">
               <div>
@@ -426,38 +329,34 @@
               </div>
               <a class="btn btn-sm btn-outline" href="https://github.com/MustafaIsmaeel/Demand-Forecasting" target="_blank" rel="noopener noreferrer">View Repo &rarr;</a>
             </div>
-
             <p class="case-lead">
-              Systematic benchmark of 8 statistical and machine learning forecasting methods across 8 industrial and simulated sparse-demand series to establish a practical model-selection router.
+              Benchmarked 8 statistical and ML methods across 8 sparse weekly demand series on a 26-week holdout to derive a practical zero-share model-selection router in R.
             </p>
-
             <div class="case-metrics">
               <div><strong>8 Series</strong><span>~3.5 yrs Weekly</span></div>
               <div><strong>8 Methods</strong><span>Stats + ML</span></div>
               <div><strong>26 Weeks</strong><span>Holdout Window</span></div>
-              <div><strong>sMAPE / MAE</strong><span>Evaluation Suite</span></div>
+              <div><strong>&gt;40% Zeros</strong><span>TSB/SBA Router</span></div>
             </div>
-
-            <div class="case-columns">
-              <div>
-                <h4>Classification &amp; Methods</h4>
-                <ul>
-                  <li>Classified weekly demand series into <em>smooth</em>, <em>intermittent</em>, and <em>lumpy</em> regimes using zero-demand share, squared coefficient of variation (CV&sup2;), and inter-demand intervals.</li>
-                  <li>Benchmarked Naive, SES, Croston, SBA, TSB, Willemain bootstrap, MLP (<code>nnet</code>), and LightGBM on identical 26-week holdouts.</li>
-                </ul>
+            <details class="arch-details">
+              <summary>Read Classification, Benchmark Methods &amp; Findings</summary>
+              <div class="case-columns">
+                <div>
+                  <h4>Regime Classification</h4>
+                  <ul>
+                    <li>Classified series into <em>smooth</em>, <em>intermittent</em>, and <em>lumpy</em> regimes using zero-demand share, CV&sup2;, and inter-demand gaps.</li>
+                    <li>Benchmarked Naive, SES, Croston, SBA, TSB, Willemain bootstrap, MLP (<code>nnet</code>), and LightGBM on sMAPE/MAE.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Production Takeaway</h4>
+                  <ul>
+                    <li><strong>High sparsity (&gt;40% zeros):</strong> TSB and SBA outperformed complex ML models with lower variance.</li>
+                    <li><strong>Trend/seasonality regimes:</strong> LightGBM and MLP captured nonlinear demand patterns cleanly.</li>
+                  </ul>
+                </div>
               </div>
-              <div>
-                <h4>Key Findings &amp; Production Rule</h4>
-                <ul>
-                  <li><strong>High sparsity (&gt;40% zeros):</strong> TSB and SBA consistently outperformed complex ML models with lower variance and simpler maintenance.</li>
-                  <li><strong>Trend/seasonal regimes:</strong> LightGBM and MLP captured nonlinear seasonality—leading to a clean automated router based on zero-share threshold.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="tag-list">
-              <span>R</span><span>tsintermittent</span><span>forecast</span><span>LightGBM</span><span>nnet (MLP)</span><span>dplyr</span><span>Metrics</span>
-            </div>
+            </details>
           </article>
         </div>
       </div>
@@ -470,7 +369,6 @@
           <div>
             <p class="section-kicker">Career</p>
             <h2>Experience</h2>
-            <p class="section-lead">Production data engineering, enterprise reporting, healthcare ML research, and software development.</p>
           </div>
         </div>
 
@@ -478,7 +376,7 @@
           <article class="timeline-card">
             <div class="timeline-head">
               <div class="timeline-org">
-                <img src="assets/ou.png" alt="Oakland University logo" class="org-logo" width="44" height="44" loading="lazy" />
+                <img src="assets/ou.png" alt="Oakland University logo" class="org-logo" width="40" height="40" loading="lazy" />
                 <div>
                   <h3>System Specialist</h3>
                   <div class="org-name">Oakland University &middot; Rochester, MI</div>
@@ -487,14 +385,14 @@
               <span class="timeline-date">Dec 2025 – Present</span>
             </div>
             <ul class="timeline-bullets">
-              <li>Administer, integrate, and optimize institutional enterprise systems, data workflows, and reporting infrastructure supporting university operations.</li>
+              <li>Administer and integrate institutional enterprise systems, automated data workflows, and reporting infrastructure.</li>
             </ul>
           </article>
 
           <article class="timeline-card">
             <div class="timeline-head">
               <div class="timeline-org">
-                <img src="assets/ellucian.png" alt="Ellucian logo" class="org-logo" width="44" height="44" loading="lazy" />
+                <img src="assets/ellucian.png" alt="Ellucian logo" class="org-logo" width="40" height="40" loading="lazy" />
                 <div>
                   <h3>Database &amp; Data Specialist</h3>
                   <div class="org-name">Ellucian / Washtenaw Community College &middot; Ann Arbor, MI</div>
@@ -503,16 +401,15 @@
               <span class="timeline-date">Apr 2024 – Nov 2025</span>
             </div>
             <ul class="timeline-bullets">
-              <li>Administered and queried <strong>MS SQL Server</strong> environments and delivered <strong>800+ faculty reports, data feeds, and Power BI dashboards</strong> for deans and senior leadership.</li>
-              <li>Built reusable Python, SQL, and Excel automation pipelines reducing manual reporting effort by <strong>60–80%</strong> while strengthening data governance and QA.</li>
-              <li>Engineered <strong>ServiceNow &harr; Banner</strong> REST API integrations and configured Ellucian CRM Recruit lifecycle workflows alongside Canvas LMS and Salesforce feeds.</li>
+              <li>Delivered <strong>800+ faculty reports, SQL data feeds, and Power BI dashboards</strong> on MS SQL Server while cutting manual reporting effort by <strong>60–80%</strong> via Python &amp; SQL automation.</li>
+              <li>Engineered <strong>ServiceNow &harr; Banner</strong> REST API integrations and automated Ellucian CRM Recruit, Canvas LMS, and Salesforce pipelines.</li>
             </ul>
           </article>
 
           <article class="timeline-card">
             <div class="timeline-head">
               <div class="timeline-org">
-                <img src="assets/iu.png" alt="Indiana University logo" class="org-logo" width="44" height="44" loading="lazy" />
+                <img src="assets/iu.png" alt="Indiana University logo" class="org-logo" width="40" height="40" loading="lazy" />
                 <div>
                   <h3>Data Analyst &amp; Machine Learning Researcher</h3>
                   <div class="org-name">Indiana University Bloomington / IU Health &middot; Bloomington, IN</div>
@@ -521,16 +418,15 @@
               <span class="timeline-date">May 2021 – Apr 2024</span>
             </div>
             <ul class="timeline-bullets">
-              <li>Built analytics and ML pipelines modeling <strong>500K+ clinical and multi-source records</strong> in Python, SQL, and R (NLP, clustering, predictive modeling), improving cross-system data accuracy by <strong>22%</strong>.</li>
-              <li>Partnered with IT to migrate reporting pipelines to <strong>Azure Synapse Analytics</strong>, cut batch transformation runtime by <strong>40%</strong>, and designed FERPA/GDPR-compliant access across 5 departments.</li>
-              <li>Mentored <strong>6+ undergraduate researchers</strong>, resulting in 3 research posters and a <strong>first-author ACM CHI publication</strong> (23.8% acceptance rate).</li>
+              <li>Modeled <strong>500K+ clinical and multi-source records</strong> in Python, SQL, and R—improving data accuracy by <strong>22%</strong>, cutting ETL runtime by <strong>40%</strong>, and migrating pipelines to Azure Synapse Analytics.</li>
+              <li>Mentored <strong>6+ undergraduate researchers</strong>, producing 3 research posters and a <strong>first-author ACM CHI publication</strong> (23.8% acceptance).</li>
             </ul>
           </article>
 
           <article class="timeline-card">
             <div class="timeline-head">
               <div class="timeline-org">
-                <img src="assets/iqvia.png" alt="IQVIA logo" class="org-logo" width="44" height="44" loading="lazy" />
+                <img src="assets/iqvia.png" alt="IQVIA logo" class="org-logo" width="40" height="40" loading="lazy" />
                 <div>
                   <h3>Software Developer</h3>
                   <div class="org-name">IQVIA (Formerly IMS Health) &middot; Remote</div>
@@ -539,14 +435,14 @@
               <span class="timeline-date">May 2017 – Jan 2019</span>
             </div>
             <ul class="timeline-bullets">
-              <li>Processed and analyzed <strong>5TB+ healthcare and insurance datasets</strong> across HPC clusters, designing software components and technical architecture documentation across the full SDLC.</li>
+              <li>Analyzed <strong>5TB+ healthcare and insurance datasets</strong> on HPC clusters and delivered production software components across the full SDLC.</li>
             </ul>
           </article>
 
           <article class="timeline-card">
             <div class="timeline-head">
               <div class="timeline-org">
-                <img src="assets/cook.png" alt="Cook Medical logo" class="org-logo" width="44" height="44" loading="lazy" />
+                <img src="assets/cook.png" alt="Cook Medical logo" class="org-logo" width="40" height="40" loading="lazy" />
                 <div>
                   <h3>System Administrator Intern</h3>
                   <div class="org-name">Cook Medical &middot; Bloomington, IN</div>
@@ -555,51 +451,39 @@
               <span class="timeline-date">May 2012 – Aug 2015</span>
             </div>
             <ul class="timeline-bullets">
-              <li>Supported Windows &amp; Linux server provisioning, security/performance log monitoring, and Tier-1/2 enterprise hardware and network operations.</li>
+              <li>Maintained Windows &amp; Linux servers, security/performance log monitoring, and enterprise IT infrastructure.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Technical Skills -->
+    <!-- Compact Technical Stack -->
     <section id="skills" class="section">
       <div class="container">
         <div class="section-header">
           <div>
             <p class="section-kicker">Capabilities</p>
             <h2>Technical Stack</h2>
-            <p class="section-lead">Core languages, modeling frameworks, data engineering infrastructure, and BI platforms.</p>
           </div>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-group">
+        <div class="skills-table">
+          <div class="skills-row">
             <h3>Languages</h3>
-            <div class="tag-list">
-              <span>Python</span><span>SQL</span><span>R</span><span>Java</span><span>C / C++</span><span>JavaScript</span><span>Bash / Shell</span><span>HTML &amp; CSS</span><span>LaTeX</span>
-            </div>
+            <p>Python, SQL, R, Java, C/C++, JavaScript, Bash/Shell, HTML/CSS, LaTeX</p>
           </div>
-
-          <div class="skill-group">
-            <h3>Data Science, ML &amp; AI</h3>
-            <div class="tag-list">
-              <span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>XGBoost / LightGBM</span><span>PyTorch</span><span>Prophet</span><span>Time-Series Forecasting</span><span>NLP &amp; LLM Agents</span><span>A/B Testing</span><span>SHAP</span>
-            </div>
+          <div class="skills-row">
+            <h3>ML, Forecasting &amp; AI</h3>
+            <p>Pandas, NumPy, scikit-learn, XGBoost, LightGBM, PyTorch, Prophet, Time-Series Modeling, NLP, LLM &amp; Agentic Workflows, SHAP, A/B Testing</p>
           </div>
-
-          <div class="skill-group">
-            <h3>Databases, Cloud &amp; ETL</h3>
-            <div class="tag-list">
-              <span>MS SQL Server</span><span>PostgreSQL / PostGIS</span><span>Oracle / PL-SQL</span><span>MySQL</span><span>MongoDB</span><span>Azure Synapse</span><span>Azure Data Factory</span><span>Spark &amp; Airflow</span><span>REST / SOAP APIs</span>
-            </div>
+          <div class="skills-row">
+            <h3>Databases &amp; Cloud</h3>
+            <p>MS SQL Server, PostgreSQL / PostGIS, Oracle / PL-SQL, MySQL, MongoDB, Azure Synapse, Azure Data Factory, Spark, Airflow, REST &amp; SOAP APIs</p>
           </div>
-
-          <div class="skill-group">
-            <h3>BI &amp; Enterprise Platforms</h3>
-            <div class="tag-list">
-              <span>Power BI (DAX)</span><span>Tableau</span><span>Looker Studio</span><span>Excel (VBA / Power Query)</span><span>ServiceNow</span><span>Power Automate</span><span>Ellucian Banner / CRM</span><span>Canvas &amp; Blue</span><span>Git / CI-CD</span>
-            </div>
+          <div class="skills-row">
+            <h3>BI &amp; Enterprise</h3>
+            <p>Power BI (DAX), Tableau, Looker Studio, Excel (VBA / Power Query), ServiceNow, Power Automate, Ellucian Banner / CRM, Canvas LMS, Git / CI-CD</p>
           </div>
         </div>
       </div>
@@ -618,18 +502,18 @@
         <div class="edu-cert-grid">
           <div class="edu-stack">
             <article class="edu-card">
-              <img src="assets/iu.png" alt="Indiana University Bloomington logo" class="org-logo" width="44" height="44" loading="lazy" />
+              <img src="assets/iu.png" alt="Indiana University Bloomington logo" class="org-logo" width="40" height="40" loading="lazy" />
               <div>
-                <h3>Master of Science in Data Science</h3>
+                <h3>M.S. in Data Science</h3>
                 <div class="org-name">Indiana University Bloomington</div>
-                <div class="edu-meta">2021 – 2024 &middot; Major GPA: 3.93 &middot; Machine Learning, Statistics, Big Data Analytics</div>
+                <div class="edu-meta">2021 – 2024 &middot; Major GPA: 3.93</div>
               </div>
             </article>
 
             <article class="edu-card">
-              <img src="assets/iu.png" alt="Indiana University Bloomington logo" class="org-logo" width="44" height="44" loading="lazy" />
+              <img src="assets/iu.png" alt="Indiana University Bloomington logo" class="org-logo" width="40" height="40" loading="lazy" />
               <div>
-                <h3>Bachelor of Science in Business Administration (Business Analytics)</h3>
+                <h3>B.S. in Business Administration (Business Analytics)</h3>
                 <div class="org-name">Indiana University Bloomington</div>
                 <div class="edu-meta">2018 – 2020 &middot; Major GPA: 3.65</div>
               </div>
@@ -637,24 +521,12 @@
           </div>
 
           <div class="cert-card">
-            <h3>Professional Certifications</h3>
+            <h3>Certifications</h3>
             <ul class="cert-list">
-              <li>
-                <strong>Power BI Data Analyst Associate</strong>
-                <span>Microsoft</span>
-              </li>
-              <li>
-                <strong>Google Analytics Associate</strong>
-                <span>Google</span>
-              </li>
-              <li>
-                <strong>Salesforce Data Associate</strong>
-                <span>Salesforce</span>
-              </li>
-              <li>
-                <strong>Full-Stack Java Development</strong>
-                <span>Udemy</span>
-              </li>
+              <li><strong>Power BI Data Analyst Associate</strong><span>Microsoft</span></li>
+              <li><strong>Google Analytics Associate</strong><span>Google</span></li>
+              <li><strong>Salesforce Data Associate</strong><span>Salesforce</span></li>
+              <li><strong>Full-Stack Java Development</strong><span>Udemy</span></li>
             </ul>
           </div>
         </div>
@@ -669,11 +541,11 @@
             <p class="section-kicker">Contact</p>
             <h2>Let’s Connect</h2>
             <p class="contact-copy">
-              Open to Data Science, Machine Learning, Analytics Engineering, and AI Automation opportunities—as well as open-source collaborations.
+              Open to Data Science, Machine Learning, Analytics Engineering, and AI Automation roles.
             </p>
           </div>
           <div class="contact-actions">
-            <a class="btn btn-primary" href="mailto:malsaegh1@gmail.com">Email malsaegh1@gmail.com</a>
+            <a class="btn btn-primary" href="mailto:malsaegh1@gmail.com">Email Me</a>
             <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="malsaegh1@gmail.com">Copy Email</button>
             <a class="btn btn-outline" href="https://linkedin.com/in/mustafa-alsaegh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a class="btn btn-outline" href="https://github.com/MustafaIsmaeel" target="_blank" rel="noopener noreferrer">GitHub</a>
